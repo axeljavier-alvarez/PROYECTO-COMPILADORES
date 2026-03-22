@@ -1,0 +1,613 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\controllers\\analyzercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:controllers\\analyzercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\services\\lexicalanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:services\\lexicalanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\controllers\\delimiterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:controllers\\delimiterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\delimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\delimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\analyzer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\analyzer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\delimiters\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\delimiters\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\delimiters\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\delimiters\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\delimiters\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\delimiters\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\delimiters\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\delimiters\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\viewmodels\\delimiterformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:viewmodels\\delimiterformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\reservedwords\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\reservedwords\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\reservedwords\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\reservedwords\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\reservedwords\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\reservedwords\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\controllers\\reservedwordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:controllers\\reservedwordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\viewmodels\\reservedwordformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:viewmodels\\reservedwordformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\lexicalerrorcatalog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\lexicalerrorcatalog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\lexicalerrorcatalog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\lexicalerrorcatalog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\views\\lexicalerrorcatalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:views\\lexicalerrorcatalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\controllers\\lexicalerrorcatalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:controllers\\lexicalerrorcatalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\viewmodels\\lexicalerrorcatalogformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:viewmodels\\lexicalerrorcatalogformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\lexicalerrorcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\lexicalerrorcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\services\\ilexicalanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:services\\ilexicalanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\analyzerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\analyzerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\lexicalanalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\lexicalanalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\lexicalerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\lexicalerror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\lexicaltoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\lexicaltoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\tokentype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\tokentype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\operatorsymbol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\operatorsymbol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\models\\reservedword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:models\\reservedword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|c:\\users\\axel5\\onedrive\\desktop\\ingeniera umg\\septimo semestre\\compiladores\\lexicoanalyzer.web\\migrations\\20260315112626_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4D100F-C6A8-D758-8674-4FAF80EB5FFA}|LexicoAnalyzer.Web.csproj|solutionrelative:migrations\\20260315112626_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:27:41.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T14:28:05.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LexicalAnalyzerService.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Services\\LexicalAnalyzerService.cs",
+              "RelativeDocumentMoniker": "Services\\LexicalAnalyzerService.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Services\\LexicalAnalyzerService.cs",
+              "RelativeToolTip": "Services\\LexicalAnalyzerService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAgwIEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:36:01.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnalyzerController.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\AnalyzerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AnalyzerController.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\AnalyzerController.cs",
+              "RelativeToolTip": "Controllers\\AnalyzerController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:37:08.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DelimitersController.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\DelimitersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DelimitersController.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\DelimitersController.cs",
+              "RelativeToolTip": "Controllers\\DelimitersController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:58:27.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T11:18:03.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:31:46.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delimiter.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\Delimiter.cs",
+              "RelativeDocumentMoniker": "Models\\Delimiter.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\Delimiter.cs",
+              "RelativeToolTip": "Models\\Delimiter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:22:26.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Analyzer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Analyzer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Analyzer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Analyzer\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:38:21.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAC4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:51:33.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Delimiters\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Delimiters\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T17:02:12.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Delimiters\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Index.cshtml",
+              "RelativeToolTip": "Views\\Delimiters\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T16:59:13.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Delimiters\\Create.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Create.cshtml",
+              "RelativeToolTip": "Views\\Delimiters\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T16:59:55.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260315112626_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Migrations\\20260315112626_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260315112626_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Migrations\\20260315112626_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260315112626_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:26:27.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Delimiters\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\Delimiters\\Create.cshtml.cs",
+              "RelativeToolTip": "Views\\Delimiters\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:17:06.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DelimiterFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\DelimiterFormViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DelimiterFormViewModel.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\DelimiterFormViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DelimiterFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:58:04.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-08T16:30:47.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ReservedWords\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ReservedWords\\Edit.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T16:23:40.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ReservedWords\\Create.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Create.cshtml",
+              "RelativeToolTip": "Views\\ReservedWords\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T16:23:15.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ReservedWords\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\ReservedWords\\Index.cshtml",
+              "RelativeToolTip": "Views\\ReservedWords\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T16:22:53.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReservedWordsController.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\ReservedWordsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReservedWordsController.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\ReservedWordsController.cs",
+              "RelativeToolTip": "Controllers\\ReservedWordsController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:21:50.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservedWordFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\ReservedWordFormViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ReservedWordFormViewModel.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\ReservedWordFormViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ReservedWordFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:21:20.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\LexicalErrorCatalog\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Edit.cshtml",
+              "RelativeToolTip": "Views\\LexicalErrorCatalog\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:50:41.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\LexicalErrorCatalog\\Create.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Create.cshtml",
+              "RelativeToolTip": "Views\\LexicalErrorCatalog\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:50:13.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\LexicalErrorCatalog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Views\\LexicalErrorCatalog\\Index.cshtml",
+              "RelativeToolTip": "Views\\LexicalErrorCatalog\\Index.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:49:41.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LexicalErrorCatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\LexicalErrorCatalogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LexicalErrorCatalogController.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Controllers\\LexicalErrorCatalogController.cs",
+              "RelativeToolTip": "Controllers\\LexicalErrorCatalogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:48:44.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LexicalErrorCatalogFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\LexicalErrorCatalogFormViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LexicalErrorCatalogFormViewModel.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\ViewModels\\LexicalErrorCatalogFormViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LexicalErrorCatalogFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:44:48.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LexicalErrorCatalog.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalErrorCatalog.cs",
+              "RelativeDocumentMoniker": "Models\\LexicalErrorCatalog.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalErrorCatalog.cs",
+              "RelativeToolTip": "Models\\LexicalErrorCatalog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:19:37.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ILexicalAnalyzerService.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Services\\ILexicalAnalyzerService.cs",
+              "RelativeDocumentMoniker": "Services\\ILexicalAnalyzerService.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Services\\ILexicalAnalyzerService.cs",
+              "RelativeToolTip": "Services\\ILexicalAnalyzerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:34:50.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AnalyzerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\AnalyzerViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\AnalyzerViewModel.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\AnalyzerViewModel.cs",
+              "RelativeToolTip": "Models\\AnalyzerViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:26:45.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LexicalAnalysisResult.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalAnalysisResult.cs",
+              "RelativeDocumentMoniker": "Models\\LexicalAnalysisResult.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalAnalysisResult.cs",
+              "RelativeToolTip": "Models\\LexicalAnalysisResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:24:49.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LexicalError.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalError.cs",
+              "RelativeDocumentMoniker": "Models\\LexicalError.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalError.cs",
+              "RelativeToolTip": "Models\\LexicalError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:24:27.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LexicalToken.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalToken.cs",
+              "RelativeDocumentMoniker": "Models\\LexicalToken.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\LexicalToken.cs",
+              "RelativeToolTip": "Models\\LexicalToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:24:10.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TokenType.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\TokenType.cs",
+              "RelativeDocumentMoniker": "Models\\TokenType.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\TokenType.cs",
+              "RelativeToolTip": "Models\\TokenType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:23:48.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OperatorSymbol.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\OperatorSymbol.cs",
+              "RelativeDocumentMoniker": "Models\\OperatorSymbol.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\OperatorSymbol.cs",
+              "RelativeToolTip": "Models\\OperatorSymbol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:22:46.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReservedWord.cs",
+              "DocumentMoniker": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\ReservedWord.cs",
+              "RelativeDocumentMoniker": "Models\\ReservedWord.cs",
+              "ToolTip": "C:\\Users\\axel5\\OneDrive\\Desktop\\INGENIERA UMG\\SEPTIMO SEMESTRE\\COMPILADORES\\LexicoAnalyzer.Web\\Models\\ReservedWord.cs",
+              "RelativeToolTip": "Models\\ReservedWord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:22:01.999Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

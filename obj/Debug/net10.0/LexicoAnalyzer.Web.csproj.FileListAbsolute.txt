@@ -1,0 +1,450 @@
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.AssemblyInfoInputs.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.AssemblyInfo.cs
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.csproj.CoreCompileInputs.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.RazorAssemblyInfo.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.RazorAssemblyInfo.cs
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.staticwebassets.runtime.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.staticwebassets.endpoints.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.exe
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.deps.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.runtimeconfig.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.pdb
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.csproj.AssemblyReference.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\bundle\LexicoAnalyzer.Web.styles.css
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\projectbundle\LexicoAnalyzer.Web.bundle.scp.css
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ex7yfz2eyy-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\f0t1sfmh3g-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\2724z2856e-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\wkavkv0ub1-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ephwwicg4e-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\243zfh53bj-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\bo1qz1mbsw-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\j73xtg9c0b-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ezqlb9700z-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\h5npjfhh7h-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\en4d8g0gbd-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\r78qkkjvdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\cviuhm0g8q-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\kfo3cuyuus-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\7gjsw5277b-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ya8nnafim8-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ay5jl8gjgo-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\qtqstptc9q-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\srswdwpgpg-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\8zvwjxm6mm-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\wq0dsu8ag1-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\kre952c4q2-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\617qdb487o-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\sc3xoskn90-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\iuf13xepgl-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ta7gbbzw6t-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\41bbavvylt-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\o06eq1xv3o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\a3fpolmwtp-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\lwtptiezdb-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\utvbdsqe8w-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\o48phrv8pd-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\lxc2ct9y3l-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\velwvuzyk6-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\c8hfiml3x5-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\rcqwzgviol-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\nzijgzqmh7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\dyj0g7y6nd-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\qlm4eznm9m-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\apyst3z8b3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\yqhntc9f6t-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\0kzrcg2hmh-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\1dntr4l4t6-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\5w6imfk80k-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\i60ge4r17y-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\62jrx23ogq-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\gf20grzeld-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\yh6hqsov3i-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\vg1mrt419j-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\bgtshay7ol-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\9l39ls148f-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\abh2ktrlnm-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\db6qbq0wcg-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\6f1piyykny-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\39raoof917-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\f7hpl7svo1-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\08udga4e62-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\m6lwb4nvlg-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\5kw3bwx93y-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\2gxkf77cjh-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\19tdt2g4xt-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\0goka1h5kz-{0}-s5212x0idz-s5212x0idz.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\q9dqr047xg-{0}-s5212x0idz-s5212x0idz.gz
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAn.A46697BE.Up2Date
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\refint\LexicoAnalyzer.Web.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.pdb
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.genruntimeconfig.cache
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\ref\LexicoAnalyzer.Web.dll
+C:\Users\Informatica\Source\Repos\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\zmxyjoh46y-{0}-khlqlydtup-khlqlydtup.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.staticwebassets.runtime.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.staticwebassets.endpoints.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.exe
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.deps.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.runtimeconfig.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\LexicoAnalyzer.Web.pdb
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.csproj.AssemblyReference.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.AssemblyInfoInputs.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.AssemblyInfo.cs
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.csproj.CoreCompileInputs.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.RazorAssemblyInfo.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.RazorAssemblyInfo.cs
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\bundle\LexicoAnalyzer.Web.styles.css
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\scopedcss\projectbundle\LexicoAnalyzer.Web.bundle.scp.css
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\zmxyjoh46y-{0}-khlqlydtup-khlqlydtup.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ex7yfz2eyy-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\f0t1sfmh3g-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\2724z2856e-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\wkavkv0ub1-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ephwwicg4e-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\243zfh53bj-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\bo1qz1mbsw-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\j73xtg9c0b-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ezqlb9700z-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\h5npjfhh7h-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\en4d8g0gbd-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\r78qkkjvdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\cviuhm0g8q-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\kfo3cuyuus-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\7gjsw5277b-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ya8nnafim8-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ay5jl8gjgo-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\qtqstptc9q-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\srswdwpgpg-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\8zvwjxm6mm-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\wq0dsu8ag1-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\kre952c4q2-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\617qdb487o-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\sc3xoskn90-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\iuf13xepgl-{0}-06098lyss8-06098lyss8.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\ta7gbbzw6t-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\41bbavvylt-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\o06eq1xv3o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\a3fpolmwtp-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\lwtptiezdb-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\utvbdsqe8w-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\o48phrv8pd-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\lxc2ct9y3l-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\velwvuzyk6-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\c8hfiml3x5-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\rcqwzgviol-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\nzijgzqmh7-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\dyj0g7y6nd-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\qlm4eznm9m-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\apyst3z8b3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\yqhntc9f6t-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\0kzrcg2hmh-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\1dntr4l4t6-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\5w6imfk80k-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\i60ge4r17y-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\62jrx23ogq-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\gf20grzeld-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\yh6hqsov3i-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\vg1mrt419j-{0}-356vix0kms-356vix0kms.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\bgtshay7ol-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\9l39ls148f-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\abh2ktrlnm-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\db6qbq0wcg-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\6f1piyykny-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\39raoof917-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\f7hpl7svo1-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\08udga4e62-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\m6lwb4nvlg-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\5kw3bwx93y-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\2gxkf77cjh-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\19tdt2g4xt-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\0goka1h5kz-{0}-s5212x0idz-s5212x0idz.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\compressed\q9dqr047xg-{0}-s5212x0idz-s5212x0idz.gz
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAn.A46697BE.Up2Date
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\refint\LexicoAnalyzer.Web.dll
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.pdb
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\LexicoAnalyzer.Web.genruntimeconfig.cache
+C:\Users\axel5\OneDrive\Desktop\INGENIERA UMG\SEPTIMO SEMESTRE\COMPILADORES\LexicoAnalyzer.Web\obj\Debug\net10.0\ref\LexicoAnalyzer.Web.dll
